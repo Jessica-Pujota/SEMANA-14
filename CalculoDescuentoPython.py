@@ -28,6 +28,3 @@ print(f"Monto final a pagar 1: {monto_compra_1 - descuento_1}")
 print(f"\nMonto compra 2: {monto_compra_2}")
 print(f"Descuento 2 ({porcentaje_descuento_2}%): {descuento_2}")
 print(f"Monto final a pagar 2: {monto_compra_2 - descuento_2}")
-
-
-
